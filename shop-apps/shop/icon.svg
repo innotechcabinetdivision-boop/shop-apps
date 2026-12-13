@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#b5652b"/>
+<g transform="translate(256 262) scale(.78) translate(-256 -262)">
+<rect x="112" y="176" width="288" height="232" rx="14" fill="#e9dcc7"/>
+<rect x="104" y="160" width="304" height="30" rx="8" fill="#6b1f2a"/>
+<rect x="134" y="208" width="114" height="174" rx="8" fill="none" stroke="#6b1f2a" stroke-width="10"/>
+<rect x="264" y="208" width="114" height="174" rx="8" fill="none" stroke="#6b1f2a" stroke-width="10"/>
+<rect x="224" y="262" width="10" height="58" rx="5" fill="#6b1f2a"/>
+<rect x="278" y="262" width="10" height="58" rx="5" fill="#6b1f2a"/>
+<rect x="128" y="404" width="256" height="18" rx="6" fill="#6b1f2a" opacity=".85"/>
+<polygon points="431.9,144.4 419.6,150.5 426.0,168.7 412.4,170.2 412.2,189.6 398.9,186.3 392.1,204.4 380.7,196.8 368.2,211.5 360.0,200.5 343.2,210.0 339.3,196.8 320.3,200.0 321.1,186.3 302.1,182.8 307.6,170.2 291.0,160.4 300.4,150.5 288.1,135.6 300.4,129.5 294.0,111.3 307.6,109.8 307.8,90.4 321.1,93.7 327.9,75.6 339.3,83.2 351.8,68.5 360.0,79.5 376.8,70.0 380.7,83.2 399.7,80.0 398.9,93.7 417.9,97.2 412.4,109.8 429.0,119.6 419.6,129.5" fill="#6b1f2a"/>
+<circle cx="360" cy="140" r="34" fill="#e9dcc7"/>
+<circle cx="360" cy="140" r="12" fill="#6b1f2a"/>
+</g>
+</svg>

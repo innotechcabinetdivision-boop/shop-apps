@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop Page</title>
+<!-- Home screen launcher for Shop Page: carries the icon, then opens the Google web app. -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Shop">
+<meta name="application-name" content="Shop">
+<meta name="theme-color" content="#b5652b">
+<style>
+  body { margin:0; min-height:100vh; display:grid; place-items:center; background:#faf6f0;
+         font:17px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:#231a17; text-align:center; }
+  img { width:120px; height:120px; border-radius:26px; box-shadow:0 2px 8px #0002; }
+  a.btn { display:inline-block; margin-top:18px; padding:14px 22px; border-radius:12px; background:#b5652b; color:#fff; text-decoration:none; }
+  .s { color:#7a6b63; font-size:14px; max-width:300px; margin:10px auto 0; }
+</style>
+</head>
+<body>
+<div>
+  <img src="icon-192.png" alt="">
+  <div id="msg" style="margin-top:14px">Opening Shop Page…</div>
+  <a id="go" class="btn" href="#" style="display:none">Open Shop Page</a>
+  <div id="help" class="s" style="display:none"></div>
+</div>
+<script src="../apps.js"></script>
+<script>
+  var url = (window.APPS && window.APPS['shop']) || '';
+  if (!/^https:\/\/script\.google\.com\//.test(url)) {
+    document.getElementById('msg').textContent = 'Link not set yet.';
+    var h = document.getElementById('help');
+    h.style.display = 'block';
+    h.textContent = 'Paste the web app link into apps.js on GitHub (the line for shop), then reopen this.';
+  } else {
+    url += location.search;                       // passes ?tv=1 through for the floor TV
+    var go = document.getElementById('go');
+    go.href = url;
+    setTimeout(function () { go.style.display = 'inline-block'; }, 2500);   // if the jump is blocked
+    location.replace(url);
+  }
+</script>
+</body>
+</html>
