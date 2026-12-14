@@ -36,11 +36,24 @@
     h.style.display = 'block';
     h.textContent = 'Paste the web app link into apps.js on GitHub (the line for brief), then reopen this.';
   } else {
-    url += location.search;                       // passes ?tv=1 through for the floor TV
+    // v2: jump straight in only when opened from the home screen icon / installed app.
+    // Opened in a normal browser tab, it stays here so "Add to Home screen" saves THIS page (with the icon).
+    var q = new URLSearchParams(location.search);
+    var tv = q.get('tv') ? '?tv=1' : '';
+    var installed = q.get('launch') === '1' || navigator.standalone === true ||
+      ['standalone', 'minimal-ui', 'fullscreen'].some(function (m) { return matchMedia('(display-mode: ' + m + ')').matches; });
     var go = document.getElementById('go');
-    go.href = url;
-    setTimeout(function () { go.style.display = 'inline-block'; }, 2500);   // if the jump is blocked
-    location.replace(url);
+    go.href = url + tv;
+    if (installed) {
+      setTimeout(function () { go.style.display = 'inline-block'; }, 2500);   // if the jump is blocked
+      location.replace(url + tv);
+    } else {
+      document.getElementById('msg').textContent = 'Tap to open, or add this page to your home screen.';
+      go.style.display = 'inline-block';
+      var h = document.getElementById('help');
+      h.style.display = 'block';
+      h.textContent = 'Phone: menu > Add page to > Home screen.  iPhone: Share > Add to Home Screen.  Laptop: install icon in the address bar.';
+    }
   }
 </script>
 </body>

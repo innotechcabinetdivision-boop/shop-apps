@@ -1,7 +1,7 @@
 {
   "name": "Shop Page",
   "short_name": "Shop",
-  "start_url": "./",
+  "start_url": "./?launch=1",
   "scope": "./",
   "display": "minimal-ui",
   "background_color": "#b5652b",

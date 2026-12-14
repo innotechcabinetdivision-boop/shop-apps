@@ -1,7 +1,7 @@
 {
   "name": "Kyal's Brief",
   "short_name": "Brief",
-  "start_url": "./",
+  "start_url": "./?launch=1",
   "scope": "./",
   "display": "minimal-ui",
   "background_color": "#6b1f2a",
